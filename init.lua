@@ -17,6 +17,11 @@ vim.api.nvim_create_autocmd({ "FocusGained", "TermLeave", "BufEnter", "CursorHol
   end,
 })
 
+vim.opt.number = true
+vim.opt.relativenumber = true
+
+require("config.right_line_numbers")
+
 vim.diagnostic.config({
   virtual_text = true, -- Set to false to disable inline text
   signs = true, -- Show icons in the sign column
